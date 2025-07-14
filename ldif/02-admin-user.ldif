@@ -1,0 +1,16 @@
+# Admin user account
+dn: uid=admin,ou=people,dc=sunjoo,dc=org
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: admin
+cn: System Administrator
+sn: Administrator
+givenName: System
+mail: admin@sunjoo.org
+userPassword: {SSHA}admin123
+loginShell: /bin/bash
+uidNumber: 1000
+gidNumber: 1000
+homeDirectory: /home/admin
+description: System Administrator Account

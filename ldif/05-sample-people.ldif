@@ -1,0 +1,77 @@
+# Sample people with posixAccount
+
+# John Doe - Frontend Developer
+dn: uid=john.doe,ou=people,dc=sunjoo,dc=org
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: john.doe
+cn: John Doe
+sn: Doe
+givenName: John
+mail: john.doe@sunjoo.org
+userPassword: {SSHA}password123
+loginShell: /bin/bash
+uidNumber: 1001
+gidNumber: 1001
+homeDirectory: /home/john.doe
+description: Frontend Developer
+departmentNumber: engineering
+title: Senior Frontend Developer
+
+# Jane Smith - Backend Developer
+dn: uid=jane.smith,ou=people,dc=sunjoo,dc=org
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: jane.smith
+cn: Jane Smith
+sn: Smith
+givenName: Jane
+mail: jane.smith@sunjoo.org
+userPassword: {SSHA}password123
+loginShell: /bin/bash
+uidNumber: 1002
+gidNumber: 1002
+homeDirectory: /home/jane.smith
+description: Backend Developer
+departmentNumber: engineering
+title: Senior Backend Developer
+
+# Bob Johnson - DevOps Engineer
+dn: uid=bob.johnson,ou=people,dc=sunjoo,dc=org
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: bob.johnson
+cn: Bob Johnson
+sn: Johnson
+givenName: Bob
+mail: bob.johnson@sunjoo.org
+userPassword: {SSHA}password123
+loginShell: /bin/bash
+uidNumber: 1003
+gidNumber: 1003
+homeDirectory: /home/bob.johnson
+description: DevOps Engineer
+departmentNumber: engineering
+title: Senior DevOps Engineer
+
+# Alice Brown - Support Manager
+dn: uid=alice.brown,ou=people,dc=sunjoo,dc=org
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: alice.brown
+cn: Alice Brown
+sn: Brown
+givenName: Alice
+mail: alice.brown@sunjoo.org
+userPassword: {SSHA}password123
+loginShell: /bin/bash
+uidNumber: 1004
+gidNumber: 1004
+homeDirectory: /home/alice.brown
+description: Support Manager
+departmentNumber: operations
+title: Customer Support Manager

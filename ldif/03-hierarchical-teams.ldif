@@ -1,0 +1,55 @@
+# Hierarchical team/department structure
+
+# Engineering Department
+dn: ou=engineering,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: engineering
+description: Engineering Department
+
+# Frontend Team under Engineering
+dn: ou=frontend,ou=engineering,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: frontend
+description: Frontend Development Team
+
+# Backend Team under Engineering
+dn: ou=backend,ou=engineering,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: backend
+description: Backend Development Team
+
+# DevOps Team under Engineering
+dn: ou=devops,ou=engineering,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: devops
+description: DevOps Team
+
+# Operations Department
+dn: ou=operations,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: operations
+description: Operations Department
+
+# Support Team under Operations
+dn: ou=support,ou=operations,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: support
+description: Customer Support Team
+
+# IT Team under Operations
+dn: ou=it,ou=operations,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: it
+description: IT Support Team
+
+# Sales Department
+dn: ou=sales,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: sales
+description: Sales Department
+
+# Marketing Department
+dn: ou=marketing,ou=teams,dc=sunjoo,dc=org
+objectClass: organizationalUnit
+ou: marketing
+description: Marketing Department

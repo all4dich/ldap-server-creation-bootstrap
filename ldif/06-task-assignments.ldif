@@ -1,0 +1,43 @@
+# Task assignments - People can be assigned to multiple tasks
+
+# Update website-redesign task with multiple members
+dn: cn=website-redesign,ou=tasks,dc=sunjoo,dc=org
+changetype: modify
+add: member
+member: uid=john.doe,ou=people,dc=sunjoo,dc=org
+-
+add: member
+member: uid=jane.smith,ou=people,dc=sunjoo,dc=org
+
+# Update api-development task with multiple members
+dn: cn=api-development,ou=tasks,dc=sunjoo,dc=org
+changetype: modify
+add: member
+member: uid=jane.smith,ou=people,dc=sunjoo,dc=org
+-
+add: member
+member: uid=bob.johnson,ou=people,dc=sunjoo,dc=org
+
+# Update database-migration task with multiple members
+dn: cn=database-migration,ou=tasks,dc=sunjoo,dc=org
+changetype: modify
+add: member
+member: uid=bob.johnson,ou=people,dc=sunjoo,dc=org
+-
+add: member
+member: uid=jane.smith,ou=people,dc=sunjoo,dc=org
+
+# Update support-portal task with multiple members
+dn: cn=support-portal,ou=tasks,dc=sunjoo,dc=org
+changetype: modify
+add: member
+member: uid=alice.brown,ou=people,dc=sunjoo,dc=org
+-
+add: member
+member: uid=john.doe,ou=people,dc=sunjoo,dc=org
+
+# Update marketing-campaign task
+dn: cn=marketing-campaign,ou=tasks,dc=sunjoo,dc=org
+changetype: modify
+add: member
+member: uid=alice.brown,ou=people,dc=sunjoo,dc=org
