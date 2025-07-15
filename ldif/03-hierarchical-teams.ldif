@@ -1,55 +1,43 @@
 # Hierarchical team/department structure
 
 # Engineering Department
-dn: ou=engineering,ou=teams,dc=sunjoo,dc=org
+dn: ou=engineering,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: engineering
 description: Engineering Department
 
 # Frontend Team under Engineering
-dn: ou=frontend,ou=engineering,ou=teams,dc=sunjoo,dc=org
+dn: ou=frontend,ou=engineering,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: frontend
 description: Frontend Development Team
 
 # Backend Team under Engineering
-dn: ou=backend,ou=engineering,ou=teams,dc=sunjoo,dc=org
+dn: ou=backend,ou=engineering,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: backend
 description: Backend Development Team
 
 # DevOps Team under Engineering
-dn: ou=devops,ou=engineering,ou=teams,dc=sunjoo,dc=org
+dn: ou=devops,ou=engineering,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: devops
 description: DevOps Team
 
-# Operations Department
-dn: ou=operations,ou=teams,dc=sunjoo,dc=org
+# Research Department 
+dn: ou=research,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
-ou: operations
-description: Operations Department
+ou: research 
+description: Research Department
 
-# Support Team under Operations
-dn: ou=support,ou=operations,ou=teams,dc=sunjoo,dc=org
+# SDV Department 
+dn: ou=sdv,ou=research,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
-ou: support
-description: Customer Support Team
+ou: sdv
+description: Software Defined Vehicle Department 
 
-# IT Team under Operations
-dn: ou=it,ou=operations,ou=teams,dc=sunjoo,dc=org
+# Biop Chip Department 
+dn: ou=bio_chip,ou=research,ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
-ou: it
-description: IT Support Team
-
-# Sales Department
-dn: ou=sales,ou=teams,dc=sunjoo,dc=org
-objectClass: organizationalUnit
-ou: sales
-description: Sales Department
-
-# Marketing Department
-dn: ou=marketing,ou=teams,dc=sunjoo,dc=org
-objectClass: organizationalUnit
-ou: marketing
-description: Marketing Department
+ou: bio_chip 
+description: Bio Chip Research Department

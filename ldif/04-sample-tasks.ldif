@@ -1,36 +1,13 @@
-# Sample tasks
-
-# Task 1: Website Redesign
-dn: cn=website-redesign,ou=tasks,dc=sunjoo,dc=org
-objectClass: groupOfNames
-cn: website-redesign
-description: Complete website redesign project
-member: uid=admin,ou=people,dc=sunjoo,dc=org
-
 # Task 2: API Development
-dn: cn=api-development,ou=tasks,dc=sunjoo,dc=org
+dn: cn=api-development,ou=tasks,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: groupOfNames
 cn: api-development
 description: Develop REST API for mobile app
-member: uid=admin,ou=people,dc=sunjoo,dc=org
+member: uid=admin,ou=people,dc=ai,dc=keti,dc=re,dc=kr
 
 # Task 3: Database Migration
-dn: cn=database-migration,ou=tasks,dc=sunjoo,dc=org
+dn: cn=database-migration,ou=tasks,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: groupOfNames
 cn: database-migration
 description: Migrate database to new infrastructure
-member: uid=admin,ou=people,dc=sunjoo,dc=org
-
-# Task 4: Customer Support Portal
-dn: cn=support-portal,ou=tasks,dc=sunjoo,dc=org
-objectClass: groupOfNames
-cn: support-portal
-description: Build customer support portal
-member: uid=admin,ou=people,dc=sunjoo,dc=org
-
-# Task 5: Marketing Campaign
-dn: cn=marketing-campaign,ou=tasks,dc=sunjoo,dc=org
-objectClass: groupOfNames
-cn: marketing-campaign
-description: Q4 marketing campaign preparation
-member: uid=admin,ou=people,dc=sunjoo,dc=org
+member: uid=admin,ou=people,dc=ai,dc=keti,dc=re,dc=kr

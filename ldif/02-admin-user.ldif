@@ -1,5 +1,5 @@
 # Admin user account
-dn: uid=admin,ou=people,dc=sunjoo,dc=org
+dn: uid=admin,ou=people,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: inetOrgPerson
 objectClass: posixAccount
 objectClass: shadowAccount

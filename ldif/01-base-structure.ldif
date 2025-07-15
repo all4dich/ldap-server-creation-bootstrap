@@ -1,5 +1,5 @@
 ## Base organizational structure for sunjoo.org
-#dn: dc=sunjoo,dc=org
+#dn: dc=ai,dc=keti,dc=re,dc=kr
 #objectClass: top
 #objectClass: dcObject
 #objectClass: organization
@@ -7,21 +7,21 @@
 #dc: sunjoo
 
 # People organizational unit
-dn: ou=people,dc=sunjoo,dc=org
+dn: ou=people,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: people
 
 # Teams organizational unit  
-dn: ou=teams,dc=sunjoo,dc=org
+dn: ou=teams,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: teams
 
 # Tasks organizational unit
-dn: ou=tasks,dc=sunjoo,dc=org
+dn: ou=tasks,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: tasks
 
 # Groups organizational unit for task assignments
-dn: ou=groups,dc=sunjoo,dc=org
+dn: ou=groups,dc=ai,dc=keti,dc=re,dc=kr
 objectClass: organizationalUnit
 ou: groups
